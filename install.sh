@@ -302,7 +302,7 @@ function run(argv) {
   check(data.status === 'active');
   check(typeof version === 'string' && /^(0|[1-9]\d*)(\.(0|[1-9]\d*)){2}$/.test(version));
   const parts = version.split('.').map(Number);
-  const floor = [2,1,0];
+  const floor = [2,2,0];
   check(parts.every(Number.isSafeInteger));
   for (let i = 0; i < 3; i++) {
     check(parts[i] >= floor[i]);

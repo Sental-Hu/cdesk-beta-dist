@@ -1,13 +1,13 @@
 {
   "status": "active",
-  "version": "2.1.0",
-  "tarball_url": "https://github.com/Sental-Hu/cdesk-beta-dist/releases/download/v2.1.0/CrewDesk-macos-arm64.tar.gz",
+  "version": "2.2.0",
+  "tarball_url": "https://github.com/Sental-Hu/cdesk-beta-dist/releases/download/v2.2.0/CrewDesk-macos-arm64.tar.gz",
   "mirror_urls": [
-    "https://ghfast.top/https://github.com/Sental-Hu/cdesk-beta-dist/releases/download/v2.1.0/CrewDesk-macos-arm64.tar.gz",
-    "https://gh-proxy.com/https://github.com/Sental-Hu/cdesk-beta-dist/releases/download/v2.1.0/CrewDesk-macos-arm64.tar.gz"
+    "https://ghfast.top/https://github.com/Sental-Hu/cdesk-beta-dist/releases/download/v2.2.0/CrewDesk-macos-arm64.tar.gz",
+    "https://gh-proxy.com/https://github.com/Sental-Hu/cdesk-beta-dist/releases/download/v2.2.0/CrewDesk-macos-arm64.tar.gz"
   ],
-  "sha256": "c1806e10921fe4d934c17ba35aaafa85d106805548544a6df6eca93d9476cc97",
-  "ed25519_sig": "PoqEjueSxpgweOzA126mZwc1pbm5G22wJjzu+J/kBTKjOpNJlp1n2i/hjdDQf4Jq+wak70zOedz6xwP7uNJeAA==",
-  "notes": "优化使用体验与稳定性，支持应用内一键检查并更新。",
-  "published_at": "2026-12-30T10:15:56.172Z"
+  "sha256": "eb38b3879b5d688b4f7550eedc27169a934cc40832dedd6728b4ee60c044a135",
+  "ed25519_sig": "Nc4+R3OuNRqDkSI21BtceCgk61SMJde2jQyMWt8qnuCE2G+915pxM1UGIVLFWUwY9/GXC/suZeOLOOd8j5/jAg==",
+  "notes": "新增首次进入按工作搭分工小部门、对话内让 AI 建改助手、已激活 AI 自动检测与分级更新，并修复视频播放与访达显示。",
+  "published_at": "2027-01-01T08:54:50.008Z"
 }
